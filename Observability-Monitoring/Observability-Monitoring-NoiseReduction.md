@@ -45,53 +45,6 @@ This guide covers monitoring fundamentals, observability architecture, metrics, 
 
 ---
 
-# SRE Interview Preparation – Observability, Monitoring & Noise Reduction
-
-**Practical revision guide for DevOps / SRE Engineers**
-
-This guide covers monitoring fundamentals, observability architecture, metrics, logs, distributed tracing, APM, alerting, noise reduction, Kubernetes monitoring, cloud monitoring, incident management and production troubleshooting.
-
-## Technology stack
-
-| Category | Tools |
-|---|---|
-| Metrics | Prometheus |
-| Visualization | Grafana |
-| Logging | Loki, Promtail, Grafana Alloy |
-| APM | New Relic |
-| Error Tracking | Sentry |
-| Distributed Tracing | OpenTelemetry, Jaeger, Tempo |
-| Cloud Monitoring | AWS CloudWatch, Azure Monitor, GCP Cloud Monitoring |
-| Notifications | Microsoft Teams, Slack, PagerDuty |
-| Infrastructure | Kubernetes, Docker, ECS, Linux |
-
----
-
-# Table of Contents
-
-1. Monitoring vs Observability
-2. Three Pillars of Observability
-3. Important SRE Monitoring Concepts
-4. SLI, SLO, SLA and Error Budget
-5. Prometheus
-6. Grafana
-7. Centralized Logging – Loki and Promtail
-8. APM – New Relic and Sentry
-9. OpenTelemetry and Distributed Tracing
-10. Alerting and Notifications
-11. Noise Reduction and Alert Management
-12. Log Filtering and Log Noise Reduction
-13. Metrics and Tracing Optimization
-14. Kubernetes, ECS and Linux Monitoring
-15. Cloud Monitoring – AWS, Azure and GCP
-16. Incident Management and Troubleshooting
-17. SRE Interview Questions and Answers
-18. Practical Implementation Guide
-19. Command Cheat Sheet
-20. Final Revision Checklist
-
----
-
 # 1. Monitoring vs Observability
 
 ## 1.1 What is Monitoring?
