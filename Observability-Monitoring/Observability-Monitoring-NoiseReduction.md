@@ -22,27 +22,28 @@ This guide covers monitoring fundamentals, observability architecture, metrics, 
 
 # Table of Contents
 
-1. Monitoring vs Observability
-2. Three Pillars of Observability
-3. Important SRE Monitoring Concepts
-4. SLI, SLO, SLA and Error Budget
-5. Prometheus
-6. Grafana
-7. Centralized Logging – Loki and Promtail
-8. APM – New Relic and Sentry
-9. OpenTelemetry and Distributed Tracing
-10. Alerting and Notifications
-11. Noise Reduction and Alert Management
-12. Log Filtering and Log Noise Reduction
-13. Metrics and Tracing Optimization
-14. Kubernetes, ECS and Linux Monitoring
-15. Cloud Monitoring – AWS, Azure and GCP
-16. Incident Management and Troubleshooting
-17. SRE Interview Questions and Answers
-18. Practical Implementation Guide
-19. Command Cheat Sheet
-20. Final Revision Checklist
+1. [Monitoring vs Observability](#1-monitoring-vs-observability)
+2. [Three Pillars of Observability](#2-three-pillars-of-observability)
+3. [SRE Monitoring Concepts](#3-sre-monitoring-concepts)
+4. [SLI, SLO, SLA and Error Budget](#4-sli-slo-sla-and-error-budget)
+5. [Prometheus](#5-prometheus)
+6. [Grafana](#6-grafana)
+7. [Loki and Log Management](#7-loki-and-log-management)
+8. [New Relic and Sentry](#8-new-relic-and-sentry)
+9. [OpenTelemetry and Distributed Tracing](#9-opentelemetry-and-distributed-tracing)
+10. [Alerting](#10-alerting)
+11. [Noise Reduction and Alert Management](#11-noise-reduction-and-alert-management)
+12. [Log Filtering and Log Noise Reduction](#12-log-filtering-and-log-noise-reduction)
+13. [Metrics and Tracing Optimization](#13-metrics-and-tracing-optimization)
+14. [Kubernetes, ECS and Linux Monitoring](#14-kubernetes-ecs-and-linux-monitoring)
+15. [AWS, Azure and GCP Monitoring](#15-aws-azure-and-gcp-monitoring)
+16. [Incident Response and Troubleshooting](#16-incident-response-and-troubleshooting)
+17. [SRE Interview Questions and Answers](#17-sre-interview-questions-and-answers)
+18. [Practical Implementation](#18-practical-implementation)
+19. [Monitoring Command Cheat Sheet](#19-monitoring-command-cheat-sheet)
+20. [Preparation Checklist](#20-preparation-checklist)
 
+---
 
 # SRE Interview Preparation – Observability, Monitoring & Noise Reduction
 
